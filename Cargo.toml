@@ -1,0 +1,9 @@
+[package]
+name = "range-merge"
+version = "0.1.0"
+edition = "2021"
+authors = ["Tessa Reed"]
+description = "Merge overlapping numeric ranges from files or standard input."
+license = "MIT"
+
+[dependencies]
