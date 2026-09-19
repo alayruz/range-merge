@@ -7,7 +7,7 @@ use std::process::ExitCode;
 
 use rmerge::{merge_ranges, read_ranges, render_ranges};
 
-const USAGE: &str = "Usage: rmerge [--in FILE]\n\nOptions:\n  --in FILE   Read ranges from FILE instead of stdin\n  -h, --help  Show this help\n";
+const USAGE: &str = "Usage: rmerge [--in FILE]\n\nReads ranges from FILE or standard input, merges overlaps,\nand writes normalized START..END lines to standard output.\n\nOptions:\n  --in FILE   Read ranges from FILE instead of stdin\n  -h, --help  Show this help\n\nExamples:\n  rmerge --in ranges.txt\n  cat ranges.txt | rmerge\n";
 
 fn main() -> ExitCode {
     match run() {
